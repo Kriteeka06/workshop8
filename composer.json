@@ -1,0 +1,17 @@
+{
+    "name": "kriteekaneupane/workshop8",
+    "autoload": {
+        "psr-4": {
+            "Kriteekaneupane\\Workshop8\\": "app/"
+        }
+    },
+    "require": {
+        "php": ">=8.0",
+        "jenssegers/blade": "^1.4"
+    },
+    "config": {
+        "patform": {
+            "php": "8.0"
+        }
+    }
+}
